@@ -1,0 +1,3 @@
+pandas
+python-dotenv
+recombee-api-client
