@@ -1,0 +1,5 @@
+sephora_data/
+curat/
+__pycache__/
+*.pyc
+.env
