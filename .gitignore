@@ -2,5 +2,10 @@ curat/
 __pycache__/
 *.pyc
 .env
+.venv/
 sephora_data/reviews_0-250.csv
 sephora_data/reviews_250-500.csv
+node_modules/
+dist/
+*.db
+
